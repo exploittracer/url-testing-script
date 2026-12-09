@@ -224,3 +224,5 @@ __marimo__/
 
 # Custom list
 url_check_results.csv
+reports/latest_report.csv
+logs/url_check_history.csv
